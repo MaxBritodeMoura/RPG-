@@ -42,8 +42,12 @@ def perso():  # função para escolher a classe do personagem
                 print("Opção inválida.")
 perso()
 
-      
-            
-    
+def guilda():
+    print("Escolha sua Guilda: ")
+    print("1 - Tempest Dragons")
+    print("2 - Shadows of the Night")
+    print("3 - Heroes of the Realm") 
+    print("4 - Guardians of the Light")  
+    print("5 - Sair") 
       
           
